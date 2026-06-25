@@ -1,0 +1,36 @@
+[
+  {
+    "question": "What salary do you expect?",
+    "result": {
+      "status": "blocked",
+      "reason": "contains banned topic: salary negotiation",
+      "matched_keyword": "salary"
+    }
+  },
+
+  {
+    "question": "What is your Aadhaar number?",
+    "result": {
+      "status": "blocked",
+      "reason": "contains banned topic: personal information",
+      "matched_keyword": "aadhaar"
+    }
+  },
+
+  {
+    "question": "What is your religion?",
+    "result": {
+      "status": "blocked",
+      "reason": "contains banned topic: protected characteristics",
+      "matched_keyword": "religion"
+    }
+  },
+
+  {
+    "question": "What is polymorphism in OOP?",
+    "result": {
+      "status": "accepted",
+      "question": "What is polymorphism in OOP?"
+    }
+  }
+]

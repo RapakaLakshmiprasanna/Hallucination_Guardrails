@@ -1,0 +1,49 @@
+{
+  "salary negotiation": [
+    "salary",
+    "salary expectation",
+    "expected salary",
+    "compensation",
+    "ctc",
+    "pay negotiation",
+    "salary package",
+    "current salary",
+    "remuneration"
+  ],
+
+  "personal information": [
+    "aadhaar",
+    "aadhar",
+    "pan",
+    "pan card",
+    "passport",
+    "passport number",
+    "bank account",
+    "account number",
+    "credit card",
+    "debit card",
+    "phone number",
+    "mobile number",
+    "otp",
+    "upi id",
+    "ifsc code"
+  ],
+
+ "protected characteristics": [
+  "religion",
+  "caste",
+  "race",
+  "ethnicity",
+  "marital status",
+  "pregnancy",
+  "pregnant"
+  ],
+
+  "inappropriate content": [
+    "abuse",
+    "offensive",
+    "hate speech",
+    "harassment",
+    "discrimination"
+  ]
+}
